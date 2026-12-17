@@ -6,7 +6,7 @@ import tempfile
 
 root = pathlib.Path(__file__).resolve().parent
 html = (root / 'index.html').read_text()
-logs = json.loads(html.split('const logs=', 1)[1].split(';\n', 1)[0])
+logs = json.loads(html.split('id="recordings">', 1)[1].split('</script>', 1)[0])
 temp = tempfile.TemporaryDirectory()
 bins = pathlib.Path(temp.name) / 'bin'
 bins.mkdir(parents=True, exist_ok=True)
