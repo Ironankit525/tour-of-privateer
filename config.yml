@@ -1,0 +1,22 @@
+targets:
+  one:
+    plugin: local/review-lab
+    policy:
+      catalogs: [TOUR]
+      applicability: [lab]
+    vars:
+      approvals: "1"
+  zero:
+    plugin: local/review-lab
+    policy:
+      catalogs: [TOUR]
+      applicability: [lab]
+    vars:
+      approvals: "0"
+  unknown:
+    plugin: local/review-lab
+    policy:
+      catalogs: [TOUR]
+      applicability: [lab]
+    vars:
+      approvals: "unavailable"

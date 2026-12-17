@@ -1,0 +1,75 @@
+{
+  "service-name": "unknown",
+  "plugin-name": "review-lab",
+  "plugin-uri": "github.com/Ironankit525/tour-of-privateer",
+  "plugin-version": "0.1.0",
+  "evaluation-suites": [
+    {
+      "name": "unknown_TOUR",
+      "result": "Needs Review",
+      "catalog-id": "TOUR",
+      "start-time": "2026-12-17T15:30:56.147403Z",
+      "end-time": "2026-12-17T15:30:56.147463Z",
+      "corrupted-state": false,
+      "control-evaluations": {
+        "metadata": {
+          "id": "unknown_TOUR",
+          "type": "EvaluationLog",
+          "gemara-version": "v1.5.0",
+          "date": "2026-12-17T15:30:56Z",
+          "description": "Privateer evaluation of service 'unknown' against control catalog 'TOUR'",
+          "author": {
+            "contact": {
+              "name": ""
+            },
+            "id": "review-lab",
+            "name": "review-lab",
+            "type": "Software",
+            "version": "0.1.0",
+            "uri": "github.com/Ironankit525/tour-of-privateer"
+          }
+        },
+        "result": "Needs Review",
+        "evaluations": [
+          {
+            "name": "Require review before merging",
+            "result": "Needs Review",
+            "message": "Review setting unavailable",
+            "control": {
+              "reference-id": "TOUR",
+              "entry-id": "TOUR.C01"
+            },
+            "assessment-logs": [
+              {
+                "requirement": {
+                  "reference-id": "TOUR",
+                  "entry-id": "TOUR.C01.AR01"
+                },
+                "description": "Check the review count configured for a fictional branch.",
+                "result": "Needs Review",
+                "message": "Review setting unavailable",
+                "applicability": [
+                  "lab"
+                ],
+                "steps": [
+                  "main.RequireApproval"
+                ],
+                "steps-executed": 1,
+                "start": "2026-12-17T21:00:56+05:30",
+                "end": "2026-12-17T21:00:56+05:30"
+              }
+            ]
+          }
+        ],
+        "target": {
+          "id": "unknown",
+          "name": "unknown",
+          "owner": {
+            "name": ""
+          },
+          "type": "Software"
+        }
+      }
+    }
+  ]
+}

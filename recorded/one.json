@@ -1,0 +1,76 @@
+{
+  "service-name": "one",
+  "plugin-name": "review-lab",
+  "plugin-uri": "github.com/Ironankit525/tour-of-privateer",
+  "plugin-version": "0.1.0",
+  "evaluation-suites": [
+    {
+      "name": "one_TOUR",
+      "result": "Passed",
+      "catalog-id": "TOUR",
+      "start-time": "2026-12-17T15:30:56.066338Z",
+      "end-time": "2026-12-17T15:30:56.066458Z",
+      "corrupted-state": false,
+      "control-evaluations": {
+        "metadata": {
+          "id": "one_TOUR",
+          "type": "EvaluationLog",
+          "gemara-version": "v1.5.0",
+          "date": "2026-12-17T15:30:56Z",
+          "description": "Privateer evaluation of service 'one' against control catalog 'TOUR'",
+          "author": {
+            "contact": {
+              "name": ""
+            },
+            "id": "review-lab",
+            "name": "review-lab",
+            "type": "Software",
+            "version": "0.1.0",
+            "uri": "github.com/Ironankit525/tour-of-privateer"
+          }
+        },
+        "result": "Passed",
+        "evaluations": [
+          {
+            "name": "Require review before merging",
+            "result": "Passed",
+            "message": "Required approvals: 1",
+            "control": {
+              "reference-id": "TOUR",
+              "entry-id": "TOUR.C01"
+            },
+            "assessment-logs": [
+              {
+                "requirement": {
+                  "reference-id": "TOUR",
+                  "entry-id": "TOUR.C01.AR01"
+                },
+                "description": "Check the review count configured for a fictional branch.",
+                "result": "Passed",
+                "message": "Required approvals: 1",
+                "applicability": [
+                  "lab"
+                ],
+                "steps": [
+                  "main.RequireApproval"
+                ],
+                "steps-executed": 1,
+                "start": "2026-12-17T21:00:56+05:30",
+                "end": "2026-12-17T21:00:56+05:30",
+                "confidence-level": "High"
+              }
+            ]
+          }
+        ],
+        "target": {
+          "id": "one",
+          "name": "one",
+          "owner": {
+            "name": ""
+          },
+          "type": "Software"
+        }
+      }
+    }
+  ]
+}

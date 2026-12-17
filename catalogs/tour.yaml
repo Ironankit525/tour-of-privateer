@@ -1,0 +1,20 @@
+title: Tour review exercise
+metadata:
+  id: TOUR
+  type: ControlCatalog
+  version: "1.0.0"
+  description: Small teaching example with invented review settings.
+  author:
+    id: tour
+    name: Ankit Kumar
+    type: Human
+controls:
+  - id: TOUR.C01
+    title: Require review before merging
+    objective: Check the review count configured for a fictional branch.
+    family: Reviews
+    assessment-requirements:
+      - id: TOUR.C01.AR01
+        text: The configured minimum number of approvals must be at least one.
+        applicability: [lab]
+        state: Active
